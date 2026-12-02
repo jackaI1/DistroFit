@@ -19,13 +19,3 @@ recordings/
 dist/
 build/
 .DS_Store
-# Local .NET validation build output
-**/bin/
-**/obj/
-powerbi/**/.pbi/
-powerbi/NativeCheck/bin/
-powerbi/NativeCheck/obj/
-native-evidence/
-
-# Local Python package metadata
-*.egg-info/
